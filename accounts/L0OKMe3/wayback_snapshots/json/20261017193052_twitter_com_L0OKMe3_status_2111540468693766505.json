@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1795072631169044480",
+    "conversation_id": "2111471607822893285",
+    "created_at": "2026-10-17T19:30:52.000Z",
+    "display_text_range": [
+      25,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T20:30:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111540468693766505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1829195018311282688",
+          "start": 0,
+          "username": "SSSalenA_owo"
+        },
+        {
+          "end": 24,
+          "id": "1940556180482293761",
+          "start": 14,
+          "username": "ZY_050204"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111540468693766505",
+    "in_reply_to_user_id": "1829195018311282688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111516577212588186",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SSSalenA_owo @ZY_050204 事实上 并没有 恰恰相反是因为你太好了。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2111516577212588186].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2111516577212588186",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2111516577212588186"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1795072631169044480",
+        "conversation_id": "2111471607822893285",
+        "created_at": "2026-10-17T19:30:52.000Z",
+        "display_text_range": [
+          25,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T20:30:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111540468693766505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1829195018311282688",
+              "start": 0,
+              "username": "SSSalenA_owo"
+            },
+            {
+              "end": 24,
+              "id": "1940556180482293761",
+              "start": 14,
+              "username": "ZY_050204"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111540468693766505",
+        "in_reply_to_user_id": "1829195018311282688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111516577212588186",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SSSalenA_owo @ZY_050204 事实上 并没有 恰恰相反是因为你太好了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-27T12:40:58.000Z",
+        "description": "@qhqq114514 一位活在过去的怀旧者\n嚯 让我做选择还不如让盲人去开车",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "qhqq114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/duoduofuo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/duoduofuo",
+                "start": 0,
+                "url": "https://t.co/ZLduecxvmn"
+              }
+            ]
+          }
+        },
+        "id": "1795072631169044480",
+        "is_identity_verified": false,
+        "location": "失傳媒體",
+        "most_recent_tweet_id": "2111540468693766505",
+        "name": "R·G_X3💤",
+        "pinned_tweet_id": "1841674811069825079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795072631169044480/1789194840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111447918662324224/UNr8AMYt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7030,
+          "following_count": 226,
+          "like_count": 32791,
+          "listed_count": 20,
+          "media_count": 250,
+          "tweet_count": 1423
+        },
+        "url": "https://t.co/ZLduecxvmn",
+        "username": "L0OKMe3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-29T16:31:02.000Z",
+        "description": "某人的樹洞",
+        "id": "1829195018311282688",
+        "is_identity_verified": false,
+        "location": "Wherever",
+        "most_recent_tweet_id": "2109354261067055412",
+        "name": "紗理奈💫",
+        "pinned_tweet_id": "1976967465390489795",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1829195018311282688/1791651922",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108967132491051008/voiCJNHv_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 110,
+          "like_count": 4842,
+          "listed_count": 0,
+          "media_count": 354,
+          "tweet_count": 4329
+        },
+        "url": "",
+        "username": "SSSalenA_owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-02T23:40:43.000Z",
+        "description": "",
+        "id": "1940556180482293761",
+        "is_identity_verified": false,
+        "location": "Pitcairn Islands",
+        "most_recent_tweet_id": "2111513269982642570",
+        "name": "Graham.S.William",
+        "pinned_tweet_id": "2070585167652221191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1940556180482293761/1790779775",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105308792934043648/oRZmoJ5O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 173,
+          "like_count": 10118,
+          "listed_count": 0,
+          "media_count": 1787,
+          "tweet_count": 3267
+        },
+        "url": "",
+        "username": "ZY_050204",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112616762059710464",
+        "3_2112616762072264704"
+      ]
+    },
+    "author_id": "1795072631169044480",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112616776429408589",
+    "created_at": "2026-10-20T18:47:44.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T19:47:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112616776429408589"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FCaMTDbBNn",
+          "end": 113,
+          "expanded_url": "https://x.com/L0OKMe3/status/2112616776429408589/photo/1",
+          "media_key": "3_2112616762059710464",
+          "start": 90,
+          "url": "https://t.co/FCaMTDbBNn"
+        },
+        {
+          "display_url": "pic.x.com/FCaMTDbBNn",
+          "end": 113,
+          "expanded_url": "https://x.com/L0OKMe3/status/2112616776429408589/photo/1",
+          "media_key": "3_2112616762072264704",
+          "start": 90,
+          "url": "https://t.co/FCaMTDbBNn"
+        },
+        {
+          "display_url": "x.com/berrybun_04/st…",
+          "end": 137,
+          "expanded_url": "https://twitter.com/berrybun_04/status/2112581440689086897",
+          "start": 114,
+          "url": "https://t.co/yc9Xk47ptc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112616776429408589",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112616762059710464"
+      },
+      {
+        "media_key": "3_2112616762072264704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112581440689086897",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这就是你泪泪小学毕业的超智商水平呀 你泪姐现在可是疯狂用左脑攻击右脑分析出了超理解能力的水平\n大概就是学历和智商都摆在那 能做到这个样子已经很厉害了呀\n再怎么样表达就是心直口快呢 https://t.co/FCaMTDbBNn https://t.co/yc9Xk47ptc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112616762059710464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGFwIEa4AAGAJA.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112616762072264704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGFwIHacAAmvuC.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112581430996082690",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFlnlmboAI5HQa.jpg",
+        "width": 1046
+      },
+      {
+        "height": 1250,
+        "media_key": "3_2112581431042228224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFlnlxbwAAnYSj.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112581430996004864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFlnlmacAADPdp.jpg",
+        "width": 970
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112616762059710464",
+            "3_2112616762072264704"
+          ]
+        },
+        "author_id": "1795072631169044480",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112616776429408589",
+        "created_at": "2026-10-20T18:47:44.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:47:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112616776429408589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FCaMTDbBNn",
+              "end": 113,
+              "expanded_url": "https://x.com/L0OKMe3/status/2112616776429408589/photo/1",
+              "media_key": "3_2112616762059710464",
+              "start": 90,
+              "url": "https://t.co/FCaMTDbBNn"
+            },
+            {
+              "display_url": "pic.x.com/FCaMTDbBNn",
+              "end": 113,
+              "expanded_url": "https://x.com/L0OKMe3/status/2112616776429408589/photo/1",
+              "media_key": "3_2112616762072264704",
+              "start": 90,
+              "url": "https://t.co/FCaMTDbBNn"
+            },
+            {
+              "display_url": "x.com/berrybun_04/st…",
+              "end": 137,
+              "expanded_url": "https://twitter.com/berrybun_04/status/2112581440689086897",
+              "start": 114,
+              "url": "https://t.co/yc9Xk47ptc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112616776429408589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112616762059710464"
+          },
+          {
+            "media_key": "3_2112616762072264704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112581440689086897",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就是你泪泪小学毕业的超智商水平呀 你泪姐现在可是疯狂用左脑攻击右脑分析出了超理解能力的水平\n大概就是学历和智商都摆在那 能做到这个样子已经很厉害了呀\n再怎么样表达就是心直口快呢 https://t.co/FCaMTDbBNn https://t.co/yc9Xk47ptc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112581430996082690",
+            "3_2112581431042228224",
+            "3_2112581430996004864"
+          ]
+        },
+        "author_id": "1955916052925452288",
+        "conversation_id": "2112581440689086897",
+        "created_at": "2026-10-20T16:27:19.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:27:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112581440689086897"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 29,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581430996082690",
+              "start": 6,
+              "url": "https://t.co/wXmc7QVa7m"
+            },
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 29,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581431042228224",
+              "start": 6,
+              "url": "https://t.co/wXmc7QVa7m"
+            },
+            {
+              "display_url": "pic.x.com/wXmc7QVa7m",
+              "end": 29,
+              "expanded_url": "https://x.com/berrybun_04/status/2112581440689086897/photo/1",
+              "media_key": "3_2112581430996004864",
+              "start": 6,
+              "url": "https://t.co/wXmc7QVa7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112581440689086897",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112581430996082690"
+          },
+          {
+            "media_key": "3_2112581431042228224"
+          },
+          {
+            "media_key": "3_2112581430996004864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 62706,
+          "like_count": 699,
+          "quote_count": 17,
+          "reply_count": 126,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "一滴泪死了 https://t.co/wXmc7QVa7m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-27T12:40:58.000Z",
+        "description": "@qhqq114514 一位活在过去的怀旧者\n或许你们可以叫我时行 或者伊卡。\nR·G是R·Guest是常驻客的意思 是代称\n我喜欢大家",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "qhqq114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/duoduofuo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/duoduofuo",
+                "start": 0,
+                "url": "https://t.co/ZLduecxvmn"
+              }
+            ]
+          }
+        },
+        "id": "1795072631169044480",
+        "is_identity_verified": false,
+        "location": "it/it's/them",
+        "most_recent_tweet_id": "2112616776429408589",
+        "name": "R·G_X3💤",
+        "pinned_tweet_id": "1841674811069825079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795072631169044480/1792518419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112575233060376576/Mu1Sn_kX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7030,
+          "following_count": 226,
+          "like_count": 32835,
+          "listed_count": 20,
+          "media_count": 251,
+          "tweet_count": 1436
+        },
+        "url": "https://t.co/ZLduecxvmn",
+        "username": "L0OKMe3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T08:55:10.000Z",
+        "description": "我好呆萌 好想哭\n另一个我@fadai202202",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "fadai202202"
+              }
+            ]
+          }
+        },
+        "id": "1955916052925452288",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2112588263106175074",
+        "name": "呆呆",
+        "pinned_tweet_id": "2102689485352050965",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1955916052925452288/1776340004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053627084942258176/hlAO1A4E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7212,
+          "following_count": 1,
+          "like_count": 544,
+          "listed_count": 6,
+          "media_count": 137,
+          "tweet_count": 1053
+        },
+        "url": "",
+        "username": "berrybun_04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

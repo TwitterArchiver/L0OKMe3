@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111546652217487360",
+        "3_2111546652225912832"
+      ]
+    },
+    "author_id": "1795072631169044480",
+    "conversation_id": "2111546666969096479",
+    "created_at": "2026-10-17T19:55:30.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T20:55:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111546666969096479"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/RIvqbWQRmH",
+          "end": 53,
+          "expanded_url": "https://x.com/L0OKMe3/status/2111546666969096479/photo/1",
+          "media_key": "3_2111546652217487360",
+          "start": 30,
+          "url": "https://t.co/RIvqbWQRmH"
+        },
+        {
+          "display_url": "pic.x.com/RIvqbWQRmH",
+          "end": 53,
+          "expanded_url": "https://x.com/L0OKMe3/status/2111546666969096479/photo/1",
+          "media_key": "3_2111546652225912832",
+          "start": 30,
+          "url": "https://t.co/RIvqbWQRmH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111546666969096479",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111546652217487360"
+      },
+      {
+        "media_key": "3_2111546652225912832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这群人画画牛逼 都是大佬我不玩了（第一张是另外回合 我画的 https://t.co/RIvqbWQRmH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 945,
+        "media_key": "3_2111546652217487360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU24fiQWsAABn8X.jpg",
+        "width": 2048
+      },
+      {
+        "height": 945,
+        "media_key": "3_2111546652225912832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU24fiSXQAAHwaQ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111546652217487360",
+            "3_2111546652225912832"
+          ]
+        },
+        "author_id": "1795072631169044480",
+        "conversation_id": "2111546666969096479",
+        "created_at": "2026-10-17T19:55:30.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T20:55:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111546666969096479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RIvqbWQRmH",
+              "end": 53,
+              "expanded_url": "https://x.com/L0OKMe3/status/2111546666969096479/photo/1",
+              "media_key": "3_2111546652217487360",
+              "start": 30,
+              "url": "https://t.co/RIvqbWQRmH"
+            },
+            {
+              "display_url": "pic.x.com/RIvqbWQRmH",
+              "end": 53,
+              "expanded_url": "https://x.com/L0OKMe3/status/2111546666969096479/photo/1",
+              "media_key": "3_2111546652225912832",
+              "start": 30,
+              "url": "https://t.co/RIvqbWQRmH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111546666969096479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111546652217487360"
+          },
+          {
+            "media_key": "3_2111546652225912832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这群人画画牛逼 都是大佬我不玩了（第一张是另外回合 我画的 https://t.co/RIvqbWQRmH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-27T12:40:58.000Z",
+        "description": "@qhqq114514 一位活在过去的怀旧者\n嚯 让我做选择还不如让盲人去开车",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "qhqq114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/duoduofuo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/duoduofuo",
+                "start": 0,
+                "url": "https://t.co/ZLduecxvmn"
+              }
+            ]
+          }
+        },
+        "id": "1795072631169044480",
+        "is_identity_verified": false,
+        "location": "失傳媒體",
+        "most_recent_tweet_id": "2111546666969096479",
+        "name": "R·G_X3💤",
+        "pinned_tweet_id": "1841674811069825079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795072631169044480/1789194840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111447918662324224/UNr8AMYt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7030,
+          "following_count": 226,
+          "like_count": 32794,
+          "listed_count": 20,
+          "media_count": 252,
+          "tweet_count": 1425
+        },
+        "url": "https://t.co/ZLduecxvmn",
+        "username": "L0OKMe3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

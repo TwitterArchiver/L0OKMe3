@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1795072631169044480",
+    "conversation_id": "2111838882715377905",
+    "created_at": "2026-10-19T07:41:18.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:41:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112086672691134692"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2065454837077360640",
+          "start": 0,
+          "username": "634LIVINLIMBO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112086672691134692",
+    "in_reply_to_user_id": "2065454837077360640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111913391354974644",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@634LIVINLIMBO 很舒服呀 讨厌傲慢的对话"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1795072631169044480",
+        "conversation_id": "2111838882715377905",
+        "created_at": "2026-10-19T07:41:18.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:41:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112086672691134692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2065454837077360640",
+              "start": 0,
+              "username": "634LIVINLIMBO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112086672691134692",
+        "in_reply_to_user_id": "2065454837077360640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111913391354974644",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@634LIVINLIMBO 很舒服呀 讨厌傲慢的对话"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065454837077360640",
+        "conversation_id": "2111838882715377905",
+        "created_at": "2026-10-18T20:12:44.000Z",
+        "display_text_range": [
+          9,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T21:12:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111913391354974644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1795072631169044480",
+              "start": 0,
+              "username": "L0OKMe3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111913391354974644",
+        "in_reply_to_user_id": "1795072631169044480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111838882715377905",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@L0OKMe3 好赞同，，同意的一知半解可以很坦然地展示自己的无知，就算一瓶子不满也可以聊的很开心而不用担心被笑话，，，，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-27T12:40:58.000Z",
+        "description": "@qhqq114514 一位活在过去的怀旧者\n或许你们可以叫我时行 或者伊卡。\nR·G是R·Guest是常驻客的意思 是代称\n我喜欢大家",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "qhqq114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/duoduofuo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/duoduofuo",
+                "start": 0,
+                "url": "https://t.co/ZLduecxvmn"
+              }
+            ]
+          }
+        },
+        "id": "1795072631169044480",
+        "is_identity_verified": false,
+        "location": "it/it's/them",
+        "most_recent_tweet_id": "2112086672691134692",
+        "name": "R·G_X3💤",
+        "pinned_tweet_id": "1841674811069825079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795072631169044480/1789194840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111447918662324224/UNr8AMYt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7032,
+          "following_count": 226,
+          "like_count": 32815,
+          "listed_count": 20,
+          "media_count": 253,
+          "tweet_count": 1436
+        },
+        "url": "https://t.co/ZLduecxvmn",
+        "username": "L0OKMe3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T15:23:40.000Z",
+        "description": "前世@outcast7outcast",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "outcast7outcast"
+              }
+            ]
+          }
+        },
+        "id": "2065454837077360640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112038972922667240",
+        "name": "一闪一闪伤心心",
+        "pinned_tweet_id": "2109686181172789277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065454837077360640/1782178677",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069233245045350400/WEqGF8cR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 38,
+          "like_count": 819,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "634LIVINLIMBO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

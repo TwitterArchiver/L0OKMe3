@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1795072631169044480",
+    "conversation_id": "2113296300297031788",
+    "created_at": "2026-10-22T15:47:55.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:47:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113296300297031788"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cuplrusttt/sta…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/cuplrusttt/status/2113177913659126106",
+          "start": 24,
+          "url": "https://t.co/CP3GYvCDTk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113296300297031788",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113177913659126106",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "反过来想 婚礼的新娘可以选择拒绝婚纱穿西装吗？ https://t.co/CP3GYvCDTk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1795072631169044480",
+        "conversation_id": "2113296300297031788",
+        "created_at": "2026-10-22T15:47:55.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:47:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113296300297031788"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cuplrusttt/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/cuplrusttt/status/2113177913659126106",
+              "start": 24,
+              "url": "https://t.co/CP3GYvCDTk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113296300297031788",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113177913659126106",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "反过来想 婚礼的新娘可以选择拒绝婚纱穿西装吗？ https://t.co/CP3GYvCDTk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1456243266186211332",
+        "conversation_id": "2113177913659126106",
+        "created_at": "2026-10-22T07:57:30.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113177913659126106"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113177913659126106",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 447485,
+          "like_count": 1739,
+          "quote_count": 4,
+          "reply_count": 233,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "不理解为什么不少人日常穿搭很保守，但婚纱礼服要大露乳沟，搞得在场宾客都有点儿尴尬。我觉得反过来才对嘛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-27T12:40:58.000Z",
+        "description": "@qhqq114514 一位活在过去的怀旧者\n或许你们可以叫我时行 或者伊卡。过去式\nR·G是R·Guest是常驻客的意思 是代称\n我喜欢大家",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "qhqq114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/duoduofuo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/duoduofuo",
+                "start": 0,
+                "url": "https://t.co/ZLduecy3bV"
+              }
+            ]
+          }
+        },
+        "id": "1795072631169044480",
+        "is_identity_verified": false,
+        "location": "it/it's/them",
+        "most_recent_tweet_id": "2113296300297031788",
+        "name": "廿仄夫💤",
+        "pinned_tweet_id": "1841674811069825079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795072631169044480/1792518419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112575233060376576/Mu1Sn_kX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7029,
+          "following_count": 226,
+          "like_count": 32861,
+          "listed_count": 20,
+          "media_count": 251,
+          "tweet_count": 1448
+        },
+        "url": "https://t.co/ZLduecy3bV",
+        "username": "L0OKMe3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-04T12:53:54.000Z",
+        "description": "裸辞旅行中/律师/AI/赛博Bistro @ZCupl41916",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "ZCupl41916"
+              }
+            ]
+          }
+        },
+        "id": "1456243266186211332",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113292346846781441",
+        "name": "Rusttt",
+        "pinned_tweet_id": "1983163875135832497",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1456243266186211332/1738268963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1658123289196101632/IInnJ6r5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9286,
+          "following_count": 597,
+          "like_count": 53988,
+          "listed_count": 29,
+          "media_count": 596,
+          "tweet_count": 5116
+        },
+        "url": "",
+        "username": "CuplRusttt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1795072631169044480",
+    "conversation_id": "2112809953375490433",
+    "created_at": "2026-10-22T01:48:49.000Z",
+    "display_text_range": [
+      16,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T02:48:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113085133163291030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2109375899070304256",
+          "start": 0,
+          "username": "woshijunji2778"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113085133163291030",
+    "in_reply_to_user_id": "2109375899070304256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112809953375490433",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@woshijunji2778 这波毛泽东明显是第五玩多了 打上国服S牌先知 因此获得超能力 在任何领域都可以有预知未来的能力"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2112809935717474304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVI1cUBbIAA9Pa5.jpg",
+        "width": 1408
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1795072631169044480",
+        "conversation_id": "2112809953375490433",
+        "created_at": "2026-10-22T01:48:49.000Z",
+        "display_text_range": [
+          16,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T02:48:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113085133163291030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2109375899070304256",
+              "start": 0,
+              "username": "woshijunji2778"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113085133163291030",
+        "in_reply_to_user_id": "2109375899070304256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112809953375490433",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@woshijunji2778 这波毛泽东明显是第五玩多了 打上国服S牌先知 因此获得超能力 在任何领域都可以有预知未来的能力"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112809935717474304"
+          ]
+        },
+        "author_id": "2109375899070304256",
+        "conversation_id": "2112809953375490433",
+        "created_at": "2026-10-21T07:35:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:35:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112809953375490433"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ndI07qyoxu",
+              "end": 23,
+              "expanded_url": "https://x.com/woshijunji2778/status/2112809953375490433/photo/1",
+              "media_key": "3_2112809935717474304",
+              "start": 0,
+              "url": "https://t.co/ndI07qyoxu"
+            },
+            {
+              "display_url": "x.com/LauraTh7986350…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/LauraTh79863505/status/2107735732379140316",
+              "start": 24,
+              "url": "https://t.co/WtaKCCg9lJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112809953375490433",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112809935717474304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 22966,
+          "like_count": 807,
+          "quote_count": 11,
+          "reply_count": 53,
+          "retweet_count": 50
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107735732379140316",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/ndI07qyoxu https://t.co/WtaKCCg9lJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-27T12:40:58.000Z",
+        "description": "@qhqq114514 一位活在过去的怀旧者\n或许你们可以叫我时行 或者伊卡。\nR·G是R·Guest是常驻客的意思 是代称\n我喜欢大家",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 0,
+                "username": "qhqq114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/duoduofuo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/duoduofuo",
+                "start": 0,
+                "url": "https://t.co/ZLduecxvmn"
+              }
+            ]
+          }
+        },
+        "id": "1795072631169044480",
+        "is_identity_verified": false,
+        "location": "it/it's/them",
+        "most_recent_tweet_id": "2113085133163291030",
+        "name": "R·G_X3💤",
+        "pinned_tweet_id": "1841674811069825079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1795072631169044480/1792518419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112575233060376576/Mu1Sn_kX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7030,
+          "following_count": 226,
+          "like_count": 32839,
+          "listed_count": 20,
+          "media_count": 250,
+          "tweet_count": 1440
+        },
+        "url": "https://t.co/ZLduecxvmn",
+        "username": "L0OKMe3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-11T20:21:19.000Z",
+        "description": "Libertarian Socialism（自由意志社会主义者）\n友LGBTQIA+🏳️‍🌈🏳️‍⚧️ 也欢迎各位ally！",
+        "id": "2109375899070304256",
+        "is_identity_verified": false,
+        "location": "不存在的乌托邦",
+        "most_recent_tweet_id": "2112979860075491613",
+        "name": "全家都爱搞中表🏳️‍🌈",
+        "pinned_tweet_id": "2110181569910669671",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110165904155877376/p8XIrvLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 74,
+          "like_count": 14,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 74
+        },
+        "url": "",
+        "username": "woshijunji2778",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
